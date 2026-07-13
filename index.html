@@ -14,14 +14,15 @@
     theme: {
       extend: {
         colors: {
-          ink: '#131F2E',
-          ink2: '#1B2A3D',
-          fog: '#F1F2ED',
-          brass: '#AD7C3D',
-          brasslight: '#C9A06B',
-          pine: '#33473A',
-          mutedtext: '#5B5A54',
-          hairline: '#E4E1D6',
+          ink: '#00305B',
+          ink2: '#22384D',
+          fog: '#F4F7F9',
+          blue: '#377DBD',
+          bluelight: '#8FB9DF',
+          azure: '#0F4C85',
+          mist: '#EAF4F6',
+          mutedtext: '#525252',
+          hairline: '#DCE4EA',
         },
         fontFamily: {
           serif: ['Fraunces', 'serif'],
@@ -38,7 +39,7 @@
   body { font-family: 'Inter', sans-serif; }
   .reveal { opacity: 0; transform: translateY(16px); transition: opacity .7s ease, transform .7s ease; }
   .reveal.in { opacity: 1; transform: translateY(0); }
-  ::selection { background: #AD7C3D; color: #fff; }
+  ::selection { background: #377DBD; color: #fff; }
   a, button { -webkit-tap-highlight-color: transparent; }
 </style>
 </head>
@@ -46,7 +47,7 @@
 
 <a href="#top" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[100] bg-ink text-fog text-sm px-4 py-2 rounded">Skip to content</a>
 
-<div class="bg-pine text-fog text-center text-xs font-medium py-2 px-4">
+<div class="bg-azure text-fog text-center text-xs font-medium py-2 px-4">
   Concept mockup — a modernized homepage direction for Hedemark Law, P.C. (not the live site)
 </div>
 
@@ -54,9 +55,9 @@
 <header id="site-header" class="fixed top-0 inset-x-0 z-50 transition-all duration-300 bg-fog/90 backdrop-blur border-b border-hairline">
   <div class="max-w-7xl mx-auto px-6 lg:px-8">
     <div class="flex items-center justify-between h-20">
-      <a href="#top" class="flex items-baseline gap-1.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brass rounded">
+      <a href="#top" class="flex items-baseline gap-1.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue rounded">
         <span class="font-serif text-2xl tracking-tight text-ink">Hedemark</span>
-        <span class="font-serif text-2xl italic text-brass">Law</span>
+        <span class="font-serif text-2xl italic text-blue">Law</span>
       </a>
       <nav class="hidden lg:flex items-center gap-9 font-medium text-sm text-ink/80">
         <a href="#services" class="hover:text-ink transition-colors">Services</a>
@@ -70,7 +71,7 @@
           <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.68 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.32 1.85.55 2.81.68A2 2 0 0 1 22 16.92z"/></svg>
           415.692.1503
         </a>
-        <a href="#contact" class="inline-flex items-center gap-2 bg-ink text-fog text-sm font-medium px-5 py-2.5 rounded-full hover:bg-brass transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brass">
+        <a href="#contact" class="inline-flex items-center gap-2 bg-ink text-fog text-sm font-medium px-5 py-2.5 rounded-full hover:bg-blue transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue">
           Book a free consultation
         </a>
       </div>
@@ -95,18 +96,18 @@
 
 <!-- HERO -->
 <section id="top" class="relative pt-40 pb-28 overflow-hidden">
-  <div class="absolute inset-0 -z-10" style="background-image: radial-gradient(circle at 1px 1px, #E4E1D6 1.2px, transparent 0); background-size: 28px 28px; opacity:.7;"></div>
+  <div class="absolute inset-0 -z-10" style="background-image: radial-gradient(circle at 1px 1px, #DCE4EA 1.2px, transparent 0); background-size: 28px 28px; opacity:.7;"></div>
   <div class="max-w-7xl mx-auto px-6 lg:px-8 relative">
     <div class="max-w-3xl reveal">
-      <p class="font-mono text-xs tracking-[0.2em] uppercase text-pine mb-6">San Francisco · Estate planning, probate &amp; trust administration</p>
+      <p class="font-mono text-xs tracking-[0.2em] uppercase text-azure mb-6">San Francisco · Estate planning, probate &amp; trust administration</p>
       <h1 class="font-serif font-normal text-5xl sm:text-6xl lg:text-7xl leading-[1.05] text-ink mb-6">
-        A plan for the people you love, <span class="italic text-brass">before</span> you need one.
+        A plan for the people you love, <span class="italic text-blue">before</span> you need one.
       </h1>
       <p class="text-lg text-mutedtext max-w-xl mb-10 leading-relaxed">
         Boutique estate planning, probate, and trust administration for Bay Area families — clear guidance through life's biggest transitions, without the legal fog.
       </p>
       <div class="flex flex-wrap items-center gap-4">
-        <a href="#contact" class="inline-flex items-center gap-2 bg-brass text-white text-sm font-medium px-7 py-3.5 rounded-full hover:bg-ink transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink">
+        <a href="#contact" class="inline-flex items-center gap-2 bg-blue text-white text-sm font-medium px-7 py-3.5 rounded-full hover:bg-ink transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink">
           Book your free 20-minute consultation
           <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
         </a>
@@ -124,11 +125,11 @@
 <section class="border-y border-hairline bg-white/60">
   <div class="max-w-7xl mx-auto px-6 lg:px-8 py-6 flex flex-wrap gap-x-3 gap-y-2 justify-center lg:justify-between text-sm text-mutedtext font-medium text-center">
     <span>Serving Bay Area families since 2015</span>
-    <span class="text-brass/50 hidden sm:inline">•</span>
+    <span class="text-blue/50 hidden sm:inline">•</span>
     <span>220 Montgomery Street, Financial District</span>
-    <span class="text-brass/50 hidden sm:inline">•</span>
+    <span class="text-blue/50 hidden sm:inline">•</span>
     <span>Free initial consultation</span>
-    <span class="text-brass/50 hidden sm:inline">•</span>
+    <span class="text-blue/50 hidden sm:inline">•</span>
     <span>Estate planning · Probate · Trust administration</span>
   </div>
 </section>
@@ -136,38 +137,38 @@
 <!-- SERVICES -->
 <section id="services" class="max-w-7xl mx-auto px-6 lg:px-8 py-24">
   <div class="max-w-2xl mb-14 reveal">
-    <p class="font-mono text-xs tracking-[0.2em] uppercase text-pine mb-4">What we do</p>
+    <p class="font-mono text-xs tracking-[0.2em] uppercase text-azure mb-4">What we do</p>
     <h2 class="font-serif font-normal text-4xl lg:text-5xl text-ink mb-5">Three ways we help families plan ahead — and pick up the pieces.</h2>
     <p class="text-mutedtext text-lg leading-relaxed">Every engagement starts with a conversation about your actual family, not a fill-in-the-blank form.</p>
   </div>
   <div class="grid md:grid-cols-3 gap-6">
-    <div class="reveal bg-white border border-hairline rounded-2xl p-8 hover:border-brass/50 hover:shadow-[0_8px_30px_rgba(19,31,46,0.06)] transition-all">
-      <div class="w-11 h-11 rounded-full bg-pine/10 text-pine flex items-center justify-center mb-6">
+    <div class="reveal bg-white border border-hairline rounded-2xl p-8 hover:border-blue/50 hover:shadow-[0_8px_30px_rgba(0,48,91,0.08)] transition-all">
+      <div class="w-11 h-11 rounded-full bg-mist text-azure flex items-center justify-center mb-6">
         <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 13h6"/><path d="M9 17h6"/></svg>
       </div>
       <h3 class="font-serif font-normal text-2xl text-ink mb-3">Estate planning</h3>
       <p class="text-mutedtext leading-relaxed mb-6">Wills, revocable living trusts, powers of attorney, and healthcare directives — built around your family, not a template off the shelf.</p>
-      <a href="#faq" class="inline-flex items-center gap-1.5 text-sm font-medium text-ink hover:text-brass transition-colors">Learn more
+      <a href="#faq" class="inline-flex items-center gap-1.5 text-sm font-medium text-ink hover:text-blue transition-colors">Learn more
         <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
       </a>
     </div>
-    <div class="reveal bg-white border border-hairline rounded-2xl p-8 hover:border-brass/50 hover:shadow-[0_8px_30px_rgba(19,31,46,0.06)] transition-all">
-      <div class="w-11 h-11 rounded-full bg-pine/10 text-pine flex items-center justify-center mb-6">
+    <div class="reveal bg-white border border-hairline rounded-2xl p-8 hover:border-blue/50 hover:shadow-[0_8px_30px_rgba(0,48,91,0.08)] transition-all">
+      <div class="w-11 h-11 rounded-full bg-mist text-azure flex items-center justify-center mb-6">
         <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18"/><path d="M5 7h14"/><path d="M5 7 2 13a3 3 0 0 0 6 0z"/><path d="M19 7l-3 6a3 3 0 0 0 6 0z"/><path d="M8 21h8"/></svg>
       </div>
       <h3 class="font-serif font-normal text-2xl text-ink mb-3">Probate</h3>
       <p class="text-mutedtext leading-relaxed mb-6">When there's no trust, or a trust wasn't fully funded, we guide executors and heirs through California probate court calmly and clearly.</p>
-      <a href="#faq" class="inline-flex items-center gap-1.5 text-sm font-medium text-ink hover:text-brass transition-colors">Learn more
+      <a href="#faq" class="inline-flex items-center gap-1.5 text-sm font-medium text-ink hover:text-blue transition-colors">Learn more
         <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
       </a>
     </div>
-    <div class="reveal bg-white border border-hairline rounded-2xl p-8 hover:border-brass/50 hover:shadow-[0_8px_30px_rgba(19,31,46,0.06)] transition-all">
-      <div class="w-11 h-11 rounded-full bg-pine/10 text-pine flex items-center justify-center mb-6">
+    <div class="reveal bg-white border border-hairline rounded-2xl p-8 hover:border-blue/50 hover:shadow-[0_8px_30px_rgba(0,48,91,0.08)] transition-all">
+      <div class="w-11 h-11 rounded-full bg-mist text-azure flex items-center justify-center mb-6">
         <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
       </div>
       <h3 class="font-serif font-normal text-2xl text-ink mb-3">Trust administration</h3>
       <p class="text-mutedtext leading-relaxed mb-6">Named trustee or executor? We handle the notices, accountings, and distributions so you can focus on your family.</p>
-      <a href="#faq" class="inline-flex items-center gap-1.5 text-sm font-medium text-ink hover:text-brass transition-colors">Learn more
+      <a href="#faq" class="inline-flex items-center gap-1.5 text-sm font-medium text-ink hover:text-blue transition-colors">Learn more
         <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
       </a>
     </div>
@@ -178,7 +179,7 @@
 <section id="approach" class="bg-ink text-fog py-24">
   <div class="max-w-7xl mx-auto px-6 lg:px-8">
     <div class="max-w-2xl mb-16 reveal">
-      <p class="font-mono text-xs tracking-[0.2em] uppercase text-brasslight mb-4">Our approach</p>
+      <p class="font-mono text-xs tracking-[0.2em] uppercase text-bluelight mb-4">Our approach</p>
       <h2 class="font-serif font-normal text-4xl lg:text-5xl mb-5">Life doesn't wait for a plan.</h2>
       <p class="text-fog/70 text-lg leading-relaxed">Most people meet an estate planning attorney only after something forces the question. Here's where a plan usually needs to meet your life.</p>
     </div>
@@ -186,77 +187,77 @@
     <div class="hidden lg:grid grid-cols-5 gap-6 relative reveal">
       <div class="absolute left-0 right-0 top-[10px] h-px bg-fog/20"></div>
       <div class="relative">
-        <span class="block w-5 h-5 rounded-full bg-ink border-2 border-brass relative z-10"></span>
+        <span class="block w-5 h-5 rounded-full bg-ink border-2 border-blue relative z-10"></span>
         <div class="mt-6">
-          <p class="font-mono text-[11px] text-brasslight uppercase tracking-wide mb-2 leading-snug">Getting married or having a child</p>
+          <p class="font-mono text-[11px] text-bluelight uppercase tracking-wide mb-2 leading-snug">Getting married or having a child</p>
           <p class="text-fog/75 text-sm leading-relaxed">The first will, healthcare directive, and guardianship plan — so the people you trust are named, not assumed.</p>
-          <p class="mt-3 text-xs text-brass font-medium">→ Estate planning</p>
+          <p class="mt-3 text-xs text-blue font-medium">→ Estate planning</p>
         </div>
       </div>
       <div class="relative">
-        <span class="block w-5 h-5 rounded-full bg-ink border-2 border-brass relative z-10"></span>
+        <span class="block w-5 h-5 rounded-full bg-ink border-2 border-blue relative z-10"></span>
         <div class="mt-6">
-          <p class="font-mono text-[11px] text-brasslight uppercase tracking-wide mb-2 leading-snug">Buying a home</p>
+          <p class="font-mono text-[11px] text-bluelight uppercase tracking-wide mb-2 leading-snug">Buying a home</p>
           <p class="text-fog/75 text-sm leading-relaxed">Titling property correctly and funding a living trust so it never has to pass through probate court.</p>
-          <p class="mt-3 text-xs text-brass font-medium">→ Trust funding</p>
+          <p class="mt-3 text-xs text-blue font-medium">→ Trust funding</p>
         </div>
       </div>
       <div class="relative">
-        <span class="block w-5 h-5 rounded-full bg-ink border-2 border-brass relative z-10"></span>
+        <span class="block w-5 h-5 rounded-full bg-ink border-2 border-blue relative z-10"></span>
         <div class="mt-6">
-          <p class="font-mono text-[11px] text-brasslight uppercase tracking-wide mb-2 leading-snug">Building your career and assets</p>
+          <p class="font-mono text-[11px] text-bluelight uppercase tracking-wide mb-2 leading-snug">Building your career and assets</p>
           <p class="text-fog/75 text-sm leading-relaxed">Revisiting the plan as your income, business, and investments grow more complex.</p>
-          <p class="mt-3 text-xs text-brass font-medium">→ Plan update</p>
+          <p class="mt-3 text-xs text-blue font-medium">→ Plan update</p>
         </div>
       </div>
       <div class="relative">
-        <span class="block w-5 h-5 rounded-full bg-ink border-2 border-brass relative z-10"></span>
+        <span class="block w-5 h-5 rounded-full bg-ink border-2 border-blue relative z-10"></span>
         <div class="mt-6">
-          <p class="font-mono text-[11px] text-brasslight uppercase tracking-wide mb-2 leading-snug">A parent or spouse passes away</p>
+          <p class="font-mono text-[11px] text-bluelight uppercase tracking-wide mb-2 leading-snug">A parent or spouse passes away</p>
           <p class="text-fog/75 text-sm leading-relaxed">Stepping in as executor or trustee is overwhelming. We handle the filings, notices, and accountings.</p>
-          <p class="mt-3 text-xs text-brass font-medium">→ Probate &amp; trust admin</p>
+          <p class="mt-3 text-xs text-blue font-medium">→ Probate &amp; trust admin</p>
         </div>
       </div>
       <div class="relative">
-        <span class="block w-5 h-5 rounded-full bg-ink border-2 border-brass relative z-10"></span>
+        <span class="block w-5 h-5 rounded-full bg-ink border-2 border-blue relative z-10"></span>
         <div class="mt-6">
-          <p class="font-mono text-[11px] text-brasslight uppercase tracking-wide mb-2 leading-snug">Retirement and legacy planning</p>
+          <p class="font-mono text-[11px] text-bluelight uppercase tracking-wide mb-2 leading-snug">Retirement and legacy planning</p>
           <p class="text-fog/75 text-sm leading-relaxed">Reviewing the plan once more, so what you've built passes on exactly the way you intend.</p>
-          <p class="mt-3 text-xs text-brass font-medium">→ Legacy review</p>
+          <p class="mt-3 text-xs text-blue font-medium">→ Legacy review</p>
         </div>
       </div>
     </div>
 
     <div class="lg:hidden space-y-8 reveal">
       <div class="pl-6 border-l-2 border-fog/20 relative">
-        <span class="absolute -left-[7px] top-0.5 w-3 h-3 rounded-full bg-brass"></span>
-        <p class="font-mono text-[11px] text-brasslight uppercase tracking-wide mb-2">Getting married or having a child</p>
+        <span class="absolute -left-[7px] top-0.5 w-3 h-3 rounded-full bg-blue"></span>
+        <p class="font-mono text-[11px] text-bluelight uppercase tracking-wide mb-2">Getting married or having a child</p>
         <p class="text-fog/75 text-sm leading-relaxed">The first will, healthcare directive, and guardianship plan — so the people you trust are named, not assumed.</p>
-        <p class="mt-2 text-xs text-brass font-medium">→ Estate planning</p>
+        <p class="mt-2 text-xs text-blue font-medium">→ Estate planning</p>
       </div>
       <div class="pl-6 border-l-2 border-fog/20 relative">
-        <span class="absolute -left-[7px] top-0.5 w-3 h-3 rounded-full bg-brass"></span>
-        <p class="font-mono text-[11px] text-brasslight uppercase tracking-wide mb-2">Buying a home</p>
+        <span class="absolute -left-[7px] top-0.5 w-3 h-3 rounded-full bg-blue"></span>
+        <p class="font-mono text-[11px] text-bluelight uppercase tracking-wide mb-2">Buying a home</p>
         <p class="text-fog/75 text-sm leading-relaxed">Titling property correctly and funding a living trust so it never has to pass through probate court.</p>
-        <p class="mt-2 text-xs text-brass font-medium">→ Trust funding</p>
+        <p class="mt-2 text-xs text-blue font-medium">→ Trust funding</p>
       </div>
       <div class="pl-6 border-l-2 border-fog/20 relative">
-        <span class="absolute -left-[7px] top-0.5 w-3 h-3 rounded-full bg-brass"></span>
-        <p class="font-mono text-[11px] text-brasslight uppercase tracking-wide mb-2">Building your career and assets</p>
+        <span class="absolute -left-[7px] top-0.5 w-3 h-3 rounded-full bg-blue"></span>
+        <p class="font-mono text-[11px] text-bluelight uppercase tracking-wide mb-2">Building your career and assets</p>
         <p class="text-fog/75 text-sm leading-relaxed">Revisiting the plan as your income, business, and investments grow more complex.</p>
-        <p class="mt-2 text-xs text-brass font-medium">→ Plan update</p>
+        <p class="mt-2 text-xs text-blue font-medium">→ Plan update</p>
       </div>
       <div class="pl-6 border-l-2 border-fog/20 relative">
-        <span class="absolute -left-[7px] top-0.5 w-3 h-3 rounded-full bg-brass"></span>
-        <p class="font-mono text-[11px] text-brasslight uppercase tracking-wide mb-2">A parent or spouse passes away</p>
+        <span class="absolute -left-[7px] top-0.5 w-3 h-3 rounded-full bg-blue"></span>
+        <p class="font-mono text-[11px] text-bluelight uppercase tracking-wide mb-2">A parent or spouse passes away</p>
         <p class="text-fog/75 text-sm leading-relaxed">Stepping in as executor or trustee is overwhelming. We handle the filings, notices, and accountings.</p>
-        <p class="mt-2 text-xs text-brass font-medium">→ Probate &amp; trust admin</p>
+        <p class="mt-2 text-xs text-blue font-medium">→ Probate &amp; trust admin</p>
       </div>
       <div class="pl-6 border-l-2 border-fog/20 relative">
-        <span class="absolute -left-[7px] top-0.5 w-3 h-3 rounded-full bg-brass"></span>
-        <p class="font-mono text-[11px] text-brasslight uppercase tracking-wide mb-2">Retirement and legacy planning</p>
+        <span class="absolute -left-[7px] top-0.5 w-3 h-3 rounded-full bg-blue"></span>
+        <p class="font-mono text-[11px] text-bluelight uppercase tracking-wide mb-2">Retirement and legacy planning</p>
         <p class="text-fog/75 text-sm leading-relaxed">Reviewing the plan once more, so what you've built passes on exactly the way you intend.</p>
-        <p class="mt-2 text-xs text-brass font-medium">→ Legacy review</p>
+        <p class="mt-2 text-xs text-blue font-medium">→ Legacy review</p>
       </div>
     </div>
   </div>
@@ -267,7 +268,7 @@
   <div class="grid lg:grid-cols-[320px_1fr] gap-14 items-start">
     <div class="reveal">
       <div class="relative w-56 h-56 mx-auto lg:mx-0">
-        <div class="absolute inset-0 rounded-full border border-brass/40" style="transform: scale(1.12);"></div>
+        <div class="absolute inset-0 rounded-full border border-blue/40" style="transform: scale(1.12);"></div>
         <div class="w-full h-full rounded-full bg-ink2 flex items-center justify-center">
           <span class="font-serif text-5xl text-fog">JH</span>
         </div>
@@ -276,18 +277,18 @@
         <p class="font-serif text-xl text-ink">Justin Hedemark</p>
         <p class="text-sm text-mutedtext">Managing attorney</p>
         <div class="flex justify-center lg:justify-start gap-4 mt-4 text-mutedtext">
-          <a href="tel:+14156921503" class="hover:text-brass transition-colors" aria-label="Call Justin Hedemark">
+          <a href="tel:+14156921503" class="hover:text-blue transition-colors" aria-label="Call Justin Hedemark">
             <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.68 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.32 1.85.55 2.81.68A2 2 0 0 1 22 16.92z"/></svg>
           </a>
-          <a href="mailto:justin@hedemarklaw.com" class="hover:text-brass transition-colors" aria-label="Email Justin Hedemark">
+          <a href="mailto:justin@hedemarklaw.com" class="hover:text-blue transition-colors" aria-label="Email Justin Hedemark">
             <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
           </a>
         </div>
       </div>
     </div>
     <div class="reveal">
-      <p class="font-mono text-xs tracking-[0.2em] uppercase text-pine mb-4">About your attorney</p>
-      <h2 class="font-serif font-normal text-4xl text-ink mb-6">Every plan starts with a conversation, <span class="italic text-brass">not a form.</span></h2>
+      <p class="font-mono text-xs tracking-[0.2em] uppercase text-azure mb-4">About your attorney</p>
+      <h2 class="font-serif font-normal text-4xl text-ink mb-6">Every plan starts with a conversation, <span class="italic text-blue">not a form.</span></h2>
       <div class="space-y-4 text-mutedtext leading-relaxed">
         <p>Justin founded Hedemark Law to make estate planning feel less like paperwork and more like peace of mind. He earned his J.D. with honors, with a focus on environmental and public interest law, before turning his attention full-time to the families of the Bay Area.</p>
         <p>He's been managing attorney since 2017, and still treats every engagement the way he did his first: as one family's plan, not a template. When he's not in the office, you'll find him exploring San Francisco's North Beach or spending time with his nephew.</p>
@@ -313,10 +314,10 @@
 <!-- TESTIMONIALS -->
 <section class="bg-white border-y border-hairline py-24">
   <div class="max-w-4xl mx-auto px-6 lg:px-8 text-center reveal">
-    <p class="font-mono text-xs tracking-[0.2em] uppercase text-pine mb-4">In their words</p>
+    <p class="font-mono text-xs tracking-[0.2em] uppercase text-azure mb-4">In their words</p>
     <div id="testi-track" class="relative min-h-[220px]">
       <div class="testi-slide" data-idx="0">
-        <div class="flex justify-center gap-1 text-brass mb-6" aria-hidden="true">
+        <div class="flex justify-center gap-1 text-blue mb-6" aria-hidden="true">
           <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 6.91-1.01z"/></svg>
           <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 6.91-1.01z"/></svg>
           <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 6.91-1.01z"/></svg>
@@ -327,7 +328,7 @@
         <p class="text-sm text-mutedtext font-medium">A. Ramirez — Estate planning client</p>
       </div>
       <div class="testi-slide hidden" data-idx="1">
-        <div class="flex justify-center gap-1 text-brass mb-6" aria-hidden="true">
+        <div class="flex justify-center gap-1 text-blue mb-6" aria-hidden="true">
           <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 6.91-1.01z"/></svg>
           <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 6.91-1.01z"/></svg>
           <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 6.91-1.01z"/></svg>
@@ -338,7 +339,7 @@
         <p class="text-sm text-mutedtext font-medium">D. Chen — Trust administration client</p>
       </div>
       <div class="testi-slide hidden" data-idx="2">
-        <div class="flex justify-center gap-1 text-brass mb-6" aria-hidden="true">
+        <div class="flex justify-center gap-1 text-blue mb-6" aria-hidden="true">
           <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 6.91-1.01z"/></svg>
           <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 6.91-1.01z"/></svg>
           <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 6.91-1.01z"/></svg>
@@ -350,11 +351,11 @@
       </div>
     </div>
     <div class="flex items-center justify-center gap-3 mt-8">
-      <button id="testi-prev" aria-label="Previous testimonial" class="w-9 h-9 rounded-full border border-hairline flex items-center justify-center hover:border-brass hover:text-brass transition-colors">
+      <button id="testi-prev" aria-label="Previous testimonial" class="w-9 h-9 rounded-full border border-hairline flex items-center justify-center hover:border-blue hover:text-blue transition-colors">
         <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>
       </button>
       <div id="testi-dots" class="flex gap-2"></div>
-      <button id="testi-next" aria-label="Next testimonial" class="w-9 h-9 rounded-full border border-hairline flex items-center justify-center hover:border-brass hover:text-brass transition-colors">
+      <button id="testi-next" aria-label="Next testimonial" class="w-9 h-9 rounded-full border border-hairline flex items-center justify-center hover:border-blue hover:text-blue transition-colors">
         <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
       </button>
     </div>
@@ -364,7 +365,7 @@
 <!-- FAQ -->
 <section id="faq" class="max-w-4xl mx-auto px-6 lg:px-8 py-24">
   <div class="mb-12 reveal">
-    <p class="font-mono text-xs tracking-[0.2em] uppercase text-pine mb-4">Questions</p>
+    <p class="font-mono text-xs tracking-[0.2em] uppercase text-azure mb-4">Questions</p>
     <h2 class="font-serif font-normal text-4xl text-ink">Frequently asked questions</h2>
   </div>
   <div class="space-y-3">
@@ -410,11 +411,11 @@
 <!-- CTA -->
 <section id="contact" class="bg-ink text-fog py-24">
   <div class="max-w-4xl mx-auto px-6 lg:px-8 text-center reveal">
-    <p class="font-mono text-xs tracking-[0.2em] uppercase text-brasslight mb-5">Free 20-minute consultation</p>
+    <p class="font-mono text-xs tracking-[0.2em] uppercase text-bluelight mb-5">Free 20-minute consultation</p>
     <h2 class="font-serif font-normal text-4xl lg:text-5xl mb-6">Your family shouldn't have to guess.</h2>
     <p class="text-fog/70 text-lg mb-10 max-w-xl mx-auto">Tell us what's going on, and we'll tell you plainly what your options are — no pressure, no obligation.</p>
     <div class="flex flex-wrap items-center justify-center gap-4">
-      <a href="mailto:justin@hedemarklaw.com" class="inline-flex items-center gap-2 bg-brass text-white text-sm font-medium px-7 py-3.5 rounded-full hover:bg-white hover:text-ink transition-colors">
+      <a href="mailto:justin@hedemarklaw.com" class="inline-flex items-center gap-2 bg-blue text-white text-sm font-medium px-7 py-3.5 rounded-full hover:bg-white hover:text-ink transition-colors">
         Book online
         <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
       </a>
@@ -431,20 +432,20 @@
   <div class="max-w-7xl mx-auto px-6 lg:px-8">
     <div class="grid md:grid-cols-[1.4fr_1fr_1fr_1fr] gap-10 pb-12">
       <div>
-        <p class="font-serif text-xl text-ink mb-3">Hedemark <span class="italic text-brass">Law</span></p>
+        <p class="font-serif text-xl text-ink mb-3">Hedemark <span class="italic text-blue">Law</span></p>
         <p class="text-sm text-mutedtext leading-relaxed max-w-xs">A professional corporation focused on estate planning, probate, and trust administration in San Francisco.</p>
         <div class="flex gap-3 mt-5">
-          <a href="https://www.facebook.com/Hedemarklaw" aria-label="Facebook" class="w-9 h-9 rounded-full border border-hairline flex items-center justify-center text-mutedtext hover:border-brass hover:text-brass transition-colors text-sm font-semibold">f</a>
-          <a href="#" aria-label="LinkedIn" class="w-9 h-9 rounded-full border border-hairline flex items-center justify-center text-mutedtext hover:border-brass hover:text-brass transition-colors text-xs font-semibold">in</a>
+          <a href="https://www.facebook.com/Hedemarklaw" aria-label="Facebook" class="w-9 h-9 rounded-full border border-hairline flex items-center justify-center text-mutedtext hover:border-blue hover:text-blue transition-colors text-sm font-semibold">f</a>
+          <a href="#" aria-label="LinkedIn" class="w-9 h-9 rounded-full border border-hairline flex items-center justify-center text-mutedtext hover:border-blue hover:text-blue transition-colors text-xs font-semibold">in</a>
         </div>
       </div>
       <div>
         <p class="text-xs uppercase tracking-wide text-mutedtext mb-4">Firm</p>
         <ul class="space-y-2.5 text-sm text-ink/80">
-          <li><a href="#services" class="hover:text-brass transition-colors">Services</a></li>
-          <li><a href="#approach" class="hover:text-brass transition-colors">Our approach</a></li>
-          <li><a href="#about" class="hover:text-brass transition-colors">About Justin</a></li>
-          <li><a href="#faq" class="hover:text-brass transition-colors">FAQ</a></li>
+          <li><a href="#services" class="hover:text-blue transition-colors">Services</a></li>
+          <li><a href="#approach" class="hover:text-blue transition-colors">Our approach</a></li>
+          <li><a href="#about" class="hover:text-blue transition-colors">About Justin</a></li>
+          <li><a href="#faq" class="hover:text-blue transition-colors">FAQ</a></li>
         </ul>
       </div>
       <div>
@@ -467,7 +468,7 @@
       <div>
         <p class="text-xs uppercase tracking-wide text-mutedtext mb-4">Book online</p>
         <p class="text-sm text-ink/80 leading-relaxed mb-4">Free 20-minute consultations for estate planning, probate, and trust administration.</p>
-        <a href="#contact" class="inline-flex items-center gap-2 text-sm font-medium text-brass hover:text-ink transition-colors">
+        <a href="#contact" class="inline-flex items-center gap-2 text-sm font-medium text-blue hover:text-ink transition-colors">
           Schedule now
           <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
         </a>
@@ -531,7 +532,7 @@
   let testiIdx = 0;
   slides.forEach((_, i) => {
     const dot = document.createElement('button');
-    dot.className = 'w-2 h-2 rounded-full ' + (i === 0 ? 'bg-brass' : 'bg-hairline');
+    dot.className = 'w-2 h-2 rounded-full ' + (i === 0 ? 'bg-blue' : 'bg-hairline');
     dot.setAttribute('aria-label', `Go to testimonial ${i + 1}`);
     dot.addEventListener('click', () => showTesti(i));
     dotsWrap.appendChild(dot);
@@ -540,7 +541,7 @@
     testiIdx = (i + slides.length) % slides.length;
     slides.forEach((s, idx) => s.classList.toggle('hidden', idx !== testiIdx));
     Array.from(dotsWrap.children).forEach((d, idx) => {
-      d.classList.toggle('bg-brass', idx === testiIdx);
+      d.classList.toggle('bg-blue', idx === testiIdx);
       d.classList.toggle('bg-hairline', idx !== testiIdx);
     });
   }
