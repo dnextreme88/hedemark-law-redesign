@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hedemark Law — Modernized Homepage Concept</title>
+<meta name="description" content="Concept redesign for Hedemark Law, P.C. — estate planning, probate, and trust administration in San Francisco.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          ink: '#131F2E',
+          ink2: '#1B2A3D',
+          fog: '#F1F2ED',
+          brass: '#AD7C3D',
+          brasslight: '#C9A06B',
+          pine: '#33473A',
+          mutedtext: '#5B5A54',
+          hairline: '#E4E1D6',
+        },
+        fontFamily: {
+          serif: ['Fraunces', 'serif'],
+          sans: ['Inter', 'sans-serif'],
+          mono: ['"IBM Plex Mono"', 'monospace'],
+        }
+      }
+    }
+  }
+</script>
+<style>
+  html { scroll-behavior: smooth; }
+  [id] { scroll-margin-top: 6rem; }
+  body { font-family: 'Inter', sans-serif; }
+  .reveal { opacity: 0; transform: translateY(16px); transition: opacity .7s ease, transform .7s ease; }
+  .reveal.in { opacity: 1; transform: translateY(0); }
+  ::selection { background: #AD7C3D; color: #fff; }
+  a, button { -webkit-tap-highlight-color: transparent; }
+</style>
+</head>
+<body class="font-sans bg-fog text-ink antialiased">
+
+<a href="#top" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[100] bg-ink text-fog text-sm px-4 py-2 rounded">Skip to content</a>
+
+<div class="bg-pine text-fog text-center text-xs font-medium py-2 px-4">
+  Concept mockup — a modernized homepage direction for Hedemark Law, P.C. (not the live site)
+</div>
+
+<!-- HEADER -->
+<header id="site-header" class="fixed top-0 inset-x-0 z-50 transition-all duration-300 bg-fog/90 backdrop-blur border-b border-hairline">
+  <div class="max-w-7xl mx-auto px-6 lg:px-8">
+    <div class="flex items-center justify-between h-20">
+      <a href="#top" class="flex items-baseline gap-1.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brass rounded">
+        <span class="font-serif text-2xl tracking-tight text-ink">Hedemark</span>
+        <span class="font-serif text-2xl italic text-brass">Law</span>
+      </a>
+      <nav class="hidden lg:flex items-center gap-9 font-medium text-sm text-ink/80">
+        <a href="#services" class="hover:text-ink transition-colors">Services</a>
+        <a href="#approach" class="hover:text-ink transition-colors">Our approach</a>
+        <a href="#about" class="hover:text-ink transition-colors">About Justin</a>
+        <a href="#faq" class="hover:text-ink transition-colors">FAQ</a>
+        <a href="#contact" class="hover:text-ink transition-colors">Contact</a>
+      </nav>
+      <div class="hidden lg:flex items-center gap-5">
+        <a href="tel:+14156921503" class="flex items-center gap-2 text-sm font-medium text-ink/80 hover:text-ink transition-colors">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.68 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.32 1.85.55 2.81.68A2 2 0 0 1 22 16.92z"/></svg>
+          415.692.1503
+        </a>
+        <a href="#contact" class="inline-flex items-center gap-2 bg-ink text-fog text-sm font-medium px-5 py-2.5 rounded-full hover:bg-brass transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brass">
+          Book a free consultation
+        </a>
+      </div>
+      <button id="menu-btn" class="lg:hidden p-2 text-ink" aria-label="Open menu" aria-expanded="false">
+        <svg id="menu-icon-open" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18"/><path d="M3 12h18"/><path d="M3 18h18"/></svg>
+        <svg id="menu-icon-close" class="w-6 h-6 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="M6 6l12 12"/></svg>
+      </button>
+    </div>
+  </div>
+  <div id="mobile-menu" class="lg:hidden hidden border-t border-hairline bg-fog">
+    <nav class="flex flex-col px-6 py-6 gap-5 font-medium text-ink/80">
+      <a href="#services">Services</a>
+      <a href="#approach">Our approach</a>
+      <a href="#about">About Justin</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+      <a href="tel:+14156921503" class="text-ink">Call 415.692.1503</a>
+      <a href="#contact" class="inline-flex items-center justify-center gap-2 bg-ink text-fog text-sm font-medium px-5 py-3 rounded-full mt-2">Book a free consultation</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section id="top" class="relative pt-40 pb-28 overflow-hidden">
+  <div class="absolute inset-0 -z-10" style="background-image: radial-gradient(circle at 1px 1px, #E4E1D6 1.2px, transparent 0); background-size: 28px 28px; opacity:.7;"></div>
+  <div class="max-w-7xl mx-auto px-6 lg:px-8 relative">
+    <div class="max-w-3xl reveal">
+      <p class="font-mono text-xs tracking-[0.2em] uppercase text-pine mb-6">San Francisco · Estate planning, probate &amp; trust administration</p>
+      <h1 class="font-serif font-normal text-5xl sm:text-6xl lg:text-7xl leading-[1.05] text-ink mb-6">
+        A plan for the people you love, <span class="italic text-brass">before</span> you need one.
+      </h1>
+      <p class="text-lg text-mutedtext max-w-xl mb-10 leading-relaxed">
+        Boutique estate planning, probate, and trust administration for Bay Area families — clear guidance through life's biggest transitions, without the legal fog.
+      </p>
+      <div class="flex flex-wrap items-center gap-4">
+        <a href="#contact" class="inline-flex items-center gap-2 bg-brass text-white text-sm font-medium px-7 py-3.5 rounded-full hover:bg-ink transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink">
+          Book your free 20-minute consultation
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </a>
+        <a href="tel:+14156921503" class="inline-flex items-center gap-2 border border-ink/20 text-ink text-sm font-medium px-7 py-3.5 rounded-full hover:border-ink transition-colors">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.68 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.32 1.85.55 2.81.68A2 2 0 0 1 22 16.92z"/></svg>
+          Call (415) 692-1503
+        </a>
+      </div>
+      <p class="mt-6 text-sm text-mutedtext">No cost, no obligation — video, phone, or in person at 220 Montgomery Street.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<section class="border-y border-hairline bg-white/60">
+  <div class="max-w-7xl mx-auto px-6 lg:px-8 py-6 flex flex-wrap gap-x-3 gap-y-2 justify-center lg:justify-between text-sm text-mutedtext font-medium text-center">
+    <span>Serving Bay Area families since 2015</span>
+    <span class="text-brass/50 hidden sm:inline">•</span>
+    <span>220 Montgomery Street, Financial District</span>
+    <span class="text-brass/50 hidden sm:inline">•</span>
+    <span>Free initial consultation</span>
+    <span class="text-brass/50 hidden sm:inline">•</span>
+    <span>Estate planning · Probate · Trust administration</span>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="max-w-7xl mx-auto px-6 lg:px-8 py-24">
+  <div class="max-w-2xl mb-14 reveal">
+    <p class="font-mono text-xs tracking-[0.2em] uppercase text-pine mb-4">What we do</p>
+    <h2 class="font-serif font-normal text-4xl lg:text-5xl text-ink mb-5">Three ways we help families plan ahead — and pick up the pieces.</h2>
+    <p class="text-mutedtext text-lg leading-relaxed">Every engagement starts with a conversation about your actual family, not a fill-in-the-blank form.</p>
+  </div>
+  <div class="grid md:grid-cols-3 gap-6">
+    <div class="reveal bg-white border border-hairline rounded-2xl p-8 hover:border-brass/50 hover:shadow-[0_8px_30px_rgba(19,31,46,0.06)] transition-all">
+      <div class="w-11 h-11 rounded-full bg-pine/10 text-pine flex items-center justify-center mb-6">
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 13h6"/><path d="M9 17h6"/></svg>
+      </div>
+      <h3 class="font-serif font-normal text-2xl text-ink mb-3">Estate planning</h3>
+      <p class="text-mutedtext leading-relaxed mb-6">Wills, revocable living trusts, powers of attorney, and healthcare directives — built around your family, not a template off the shelf.</p>
+      <a href="#faq" class="inline-flex items-center gap-1.5 text-sm font-medium text-ink hover:text-brass transition-colors">Learn more
+        <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+      </a>
+    </div>
+    <div class="reveal bg-white border border-hairline rounded-2xl p-8 hover:border-brass/50 hover:shadow-[0_8px_30px_rgba(19,31,46,0.06)] transition-all">
+      <div class="w-11 h-11 rounded-full bg-pine/10 text-pine flex items-center justify-center mb-6">
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18"/><path d="M5 7h14"/><path d="M5 7 2 13a3 3 0 0 0 6 0z"/><path d="M19 7l-3 6a3 3 0 0 0 6 0z"/><path d="M8 21h8"/></svg>
+      </div>
+      <h3 class="font-serif font-normal text-2xl text-ink mb-3">Probate</h3>
+      <p class="text-mutedtext leading-relaxed mb-6">When there's no trust, or a trust wasn't fully funded, we guide executors and heirs through California probate court calmly and clearly.</p>
+      <a href="#faq" class="inline-flex items-center gap-1.5 text-sm font-medium text-ink hover:text-brass transition-colors">Learn more
+        <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+      </a>
+    </div>
+    <div class="reveal bg-white border border-hairline rounded-2xl p-8 hover:border-brass/50 hover:shadow-[0_8px_30px_rgba(19,31,46,0.06)] transition-all">
+      <div class="w-11 h-11 rounded-full bg-pine/10 text-pine flex items-center justify-center mb-6">
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+      </div>
+      <h3 class="font-serif font-normal text-2xl text-ink mb-3">Trust administration</h3>
+      <p class="text-mutedtext leading-relaxed mb-6">Named trustee or executor? We handle the notices, accountings, and distributions so you can focus on your family.</p>
+      <a href="#faq" class="inline-flex items-center gap-1.5 text-sm font-medium text-ink hover:text-brass transition-colors">Learn more
+        <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- SIGNATURE: LIFE TIMELINE -->
+<section id="approach" class="bg-ink text-fog py-24">
+  <div class="max-w-7xl mx-auto px-6 lg:px-8">
+    <div class="max-w-2xl mb-16 reveal">
+      <p class="font-mono text-xs tracking-[0.2em] uppercase text-brasslight mb-4">Our approach</p>
+      <h2 class="font-serif font-normal text-4xl lg:text-5xl mb-5">Life doesn't wait for a plan.</h2>
+      <p class="text-fog/70 text-lg leading-relaxed">Most people meet an estate planning attorney only after something forces the question. Here's where a plan usually needs to meet your life.</p>
+    </div>
+
+    <div class="hidden lg:grid grid-cols-5 gap-6 relative reveal">
+      <div class="absolute left-0 right-0 top-[10px] h-px bg-fog/20"></div>
+      <div class="relative">
+        <span class="block w-5 h-5 rounded-full bg-ink border-2 border-brass relative z-10"></span>
+        <div class="mt-6">
+          <p class="font-mono text-[11px] text-brasslight uppercase tracking-wide mb-2 leading-snug">Getting married or having a child</p>
+          <p class="text-fog/75 text-sm leading-relaxed">The first will, healthcare directive, and guardianship plan — so the people you trust are named, not assumed.</p>
+          <p class="mt-3 text-xs text-brass font-medium">→ Estate planning</p>
+        </div>
+      </div>
+      <div class="relative">
+        <span class="block w-5 h-5 rounded-full bg-ink border-2 border-brass relative z-10"></span>
+        <div class="mt-6">
+          <p class="font-mono text-[11px] text-brasslight uppercase tracking-wide mb-2 leading-snug">Buying a home</p>
+          <p class="text-fog/75 text-sm leading-relaxed">Titling property correctly and funding a living trust so it never has to pass through probate court.</p>
+          <p class="mt-3 text-xs text-brass font-medium">→ Trust funding</p>
+        </div>
+      </div>
+      <div class="relative">
+        <span class="block w-5 h-5 rounded-full bg-ink border-2 border-brass relative z-10"></span>
+        <div class="mt-6">
+          <p class="font-mono text-[11px] text-brasslight uppercase tracking-wide mb-2 leading-snug">Building your career and assets</p>
+          <p class="text-fog/75 text-sm leading-relaxed">Revisiting the plan as your income, business, and investments grow more complex.</p>
+          <p class="mt-3 text-xs text-brass font-medium">→ Plan update</p>
+        </div>
+      </div>
+      <div class="relative">
+        <span class="block w-5 h-5 rounded-full bg-ink border-2 border-brass relative z-10"></span>
+        <div class="mt-6">
+          <p class="font-mono text-[11px] text-brasslight uppercase tracking-wide mb-2 leading-snug">A parent or spouse passes away</p>
+          <p class="text-fog/75 text-sm leading-relaxed">Stepping in as executor or trustee is overwhelming. We handle the filings, notices, and accountings.</p>
+          <p class="mt-3 text-xs text-brass font-medium">→ Probate &amp; trust admin</p>
+        </div>
+      </div>
+      <div class="relative">
+        <span class="block w-5 h-5 rounded-full bg-ink border-2 border-brass relative z-10"></span>
+        <div class="mt-6">
+          <p class="font-mono text-[11px] text-brasslight uppercase tracking-wide mb-2 leading-snug">Retirement and legacy planning</p>
+          <p class="text-fog/75 text-sm leading-relaxed">Reviewing the plan once more, so what you've built passes on exactly the way you intend.</p>
+          <p class="mt-3 text-xs text-brass font-medium">→ Legacy review</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="lg:hidden space-y-8 reveal">
+      <div class="pl-6 border-l-2 border-fog/20 relative">
+        <span class="absolute -left-[7px] top-0.5 w-3 h-3 rounded-full bg-brass"></span>
+        <p class="font-mono text-[11px] text-brasslight uppercase tracking-wide mb-2">Getting married or having a child</p>
+        <p class="text-fog/75 text-sm leading-relaxed">The first will, healthcare directive, and guardianship plan — so the people you trust are named, not assumed.</p>
+        <p class="mt-2 text-xs text-brass font-medium">→ Estate planning</p>
+      </div>
+      <div class="pl-6 border-l-2 border-fog/20 relative">
+        <span class="absolute -left-[7px] top-0.5 w-3 h-3 rounded-full bg-brass"></span>
+        <p class="font-mono text-[11px] text-brasslight uppercase tracking-wide mb-2">Buying a home</p>
+        <p class="text-fog/75 text-sm leading-relaxed">Titling property correctly and funding a living trust so it never has to pass through probate court.</p>
+        <p class="mt-2 text-xs text-brass font-medium">→ Trust funding</p>
+      </div>
+      <div class="pl-6 border-l-2 border-fog/20 relative">
+        <span class="absolute -left-[7px] top-0.5 w-3 h-3 rounded-full bg-brass"></span>
+        <p class="font-mono text-[11px] text-brasslight uppercase tracking-wide mb-2">Building your career and assets</p>
+        <p class="text-fog/75 text-sm leading-relaxed">Revisiting the plan as your income, business, and investments grow more complex.</p>
+        <p class="mt-2 text-xs text-brass font-medium">→ Plan update</p>
+      </div>
+      <div class="pl-6 border-l-2 border-fog/20 relative">
+        <span class="absolute -left-[7px] top-0.5 w-3 h-3 rounded-full bg-brass"></span>
+        <p class="font-mono text-[11px] text-brasslight uppercase tracking-wide mb-2">A parent or spouse passes away</p>
+        <p class="text-fog/75 text-sm leading-relaxed">Stepping in as executor or trustee is overwhelming. We handle the filings, notices, and accountings.</p>
+        <p class="mt-2 text-xs text-brass font-medium">→ Probate &amp; trust admin</p>
+      </div>
+      <div class="pl-6 border-l-2 border-fog/20 relative">
+        <span class="absolute -left-[7px] top-0.5 w-3 h-3 rounded-full bg-brass"></span>
+        <p class="font-mono text-[11px] text-brasslight uppercase tracking-wide mb-2">Retirement and legacy planning</p>
+        <p class="text-fog/75 text-sm leading-relaxed">Reviewing the plan once more, so what you've built passes on exactly the way you intend.</p>
+        <p class="mt-2 text-xs text-brass font-medium">→ Legacy review</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="max-w-7xl mx-auto px-6 lg:px-8 py-24">
+  <div class="grid lg:grid-cols-[320px_1fr] gap-14 items-start">
+    <div class="reveal">
+      <div class="relative w-56 h-56 mx-auto lg:mx-0">
+        <div class="absolute inset-0 rounded-full border border-brass/40" style="transform: scale(1.12);"></div>
+        <div class="w-full h-full rounded-full bg-ink2 flex items-center justify-center">
+          <span class="font-serif text-5xl text-fog">JH</span>
+        </div>
+      </div>
+      <div class="mt-8 text-center lg:text-left">
+        <p class="font-serif text-xl text-ink">Justin Hedemark</p>
+        <p class="text-sm text-mutedtext">Managing attorney</p>
+        <div class="flex justify-center lg:justify-start gap-4 mt-4 text-mutedtext">
+          <a href="tel:+14156921503" class="hover:text-brass transition-colors" aria-label="Call Justin Hedemark">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.68 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.32 1.85.55 2.81.68A2 2 0 0 1 22 16.92z"/></svg>
+          </a>
+          <a href="mailto:justin@hedemarklaw.com" class="hover:text-brass transition-colors" aria-label="Email Justin Hedemark">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="reveal">
+      <p class="font-mono text-xs tracking-[0.2em] uppercase text-pine mb-4">About your attorney</p>
+      <h2 class="font-serif font-normal text-4xl text-ink mb-6">Every plan starts with a conversation, <span class="italic text-brass">not a form.</span></h2>
+      <div class="space-y-4 text-mutedtext leading-relaxed">
+        <p>Justin founded Hedemark Law to make estate planning feel less like paperwork and more like peace of mind. He earned his J.D. with honors, with a focus on environmental and public interest law, before turning his attention full-time to the families of the Bay Area.</p>
+        <p>He's been managing attorney since 2017, and still treats every engagement the way he did his first: as one family's plan, not a template. When he's not in the office, you'll find him exploring San Francisco's North Beach or spending time with his nephew.</p>
+      </div>
+      <div class="grid grid-cols-3 gap-6 mt-10 pt-8 border-t border-hairline">
+        <div>
+          <p class="font-serif text-3xl text-ink">10+</p>
+          <p class="text-xs text-mutedtext uppercase tracking-wide mt-1">Years in practice</p>
+        </div>
+        <div>
+          <p class="font-serif text-3xl text-ink">CA</p>
+          <p class="text-xs text-mutedtext uppercase tracking-wide mt-1">State bar admitted</p>
+        </div>
+        <div>
+          <p class="font-serif text-3xl text-ink">3</p>
+          <p class="text-xs text-mutedtext uppercase tracking-wide mt-1">Core practice areas</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="bg-white border-y border-hairline py-24">
+  <div class="max-w-4xl mx-auto px-6 lg:px-8 text-center reveal">
+    <p class="font-mono text-xs tracking-[0.2em] uppercase text-pine mb-4">In their words</p>
+    <div id="testi-track" class="relative min-h-[220px]">
+      <div class="testi-slide" data-idx="0">
+        <div class="flex justify-center gap-1 text-brass mb-6" aria-hidden="true">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 6.91-1.01z"/></svg>
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 6.91-1.01z"/></svg>
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 6.91-1.01z"/></svg>
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 6.91-1.01z"/></svg>
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 6.91-1.01z"/></svg>
+        </div>
+        <p class="font-serif text-2xl lg:text-3xl text-ink leading-snug mb-6">"Justin walked us through every decision without ever making us feel rushed. We finally feel like our kids are protected."</p>
+        <p class="text-sm text-mutedtext font-medium">A. Ramirez — Estate planning client</p>
+      </div>
+      <div class="testi-slide hidden" data-idx="1">
+        <div class="flex justify-center gap-1 text-brass mb-6" aria-hidden="true">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 6.91-1.01z"/></svg>
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 6.91-1.01z"/></svg>
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 6.91-1.01z"/></svg>
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 6.91-1.01z"/></svg>
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 6.91-1.01z"/></svg>
+        </div>
+        <p class="font-serif text-2xl lg:text-3xl text-ink leading-snug mb-6">"As a first-time trustee, I had no idea where to start. Justin made an overwhelming process feel manageable, one step at a time."</p>
+        <p class="text-sm text-mutedtext font-medium">D. Chen — Trust administration client</p>
+      </div>
+      <div class="testi-slide hidden" data-idx="2">
+        <div class="flex justify-center gap-1 text-brass mb-6" aria-hidden="true">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 6.91-1.01z"/></svg>
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 6.91-1.01z"/></svg>
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 6.91-1.01z"/></svg>
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 6.91-1.01z"/></svg>
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 6.91-1.01z"/></svg>
+        </div>
+        <p class="font-serif text-2xl lg:text-3xl text-ink leading-snug mb-6">"We'd put off our estate plan for years out of dread. The consultation alone was worth it — clear, honest, and not a hard sell."</p>
+        <p class="text-sm text-mutedtext font-medium">M. Okafor — Estate planning client</p>
+      </div>
+    </div>
+    <div class="flex items-center justify-center gap-3 mt-8">
+      <button id="testi-prev" aria-label="Previous testimonial" class="w-9 h-9 rounded-full border border-hairline flex items-center justify-center hover:border-brass hover:text-brass transition-colors">
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>
+      </button>
+      <div id="testi-dots" class="flex gap-2"></div>
+      <button id="testi-next" aria-label="Next testimonial" class="w-9 h-9 rounded-full border border-hairline flex items-center justify-center hover:border-brass hover:text-brass transition-colors">
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="max-w-4xl mx-auto px-6 lg:px-8 py-24">
+  <div class="mb-12 reveal">
+    <p class="font-mono text-xs tracking-[0.2em] uppercase text-pine mb-4">Questions</p>
+    <h2 class="font-serif font-normal text-4xl text-ink">Frequently asked questions</h2>
+  </div>
+  <div class="space-y-3">
+    <div class="faq-item reveal border border-hairline rounded-2xl bg-white overflow-hidden">
+      <button class="faq-trigger w-full flex items-center justify-between gap-4 text-left px-6 py-5 font-medium text-ink">
+        Do you offer free consultations?
+        <svg class="faq-chevron w-5 h-5 text-mutedtext transition-transform flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+      </button>
+      <div class="faq-panel px-6" style="max-height:0; overflow:hidden; transition: max-height .3s ease;">
+        <p class="pb-5 text-mutedtext leading-relaxed">Yes. Every initial consultation is complimentary, whether you're exploring estate planning, probate, or trust administration.</p>
+      </div>
+    </div>
+    <div class="faq-item reveal border border-hairline rounded-2xl bg-white overflow-hidden">
+      <button class="faq-trigger w-full flex items-center justify-between gap-4 text-left px-6 py-5 font-medium text-ink">
+        I can't come into the office — can we still meet?
+        <svg class="faq-chevron w-5 h-5 text-mutedtext transition-transform flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+      </button>
+      <div class="faq-panel px-6" style="max-height:0; overflow:hidden; transition: max-height .3s ease;">
+        <p class="pb-5 text-mutedtext leading-relaxed">Absolutely. We offer phone and video consultations in addition to in-person meetings at our Financial District office.</p>
+      </div>
+    </div>
+    <div class="faq-item reveal border border-hairline rounded-2xl bg-white overflow-hidden">
+      <button class="faq-trigger w-full flex items-center justify-between gap-4 text-left px-6 py-5 font-medium text-ink">
+        How much does an estate plan actually cost?
+        <svg class="faq-chevron w-5 h-5 text-mutedtext transition-transform flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+      </button>
+      <div class="faq-panel px-6" style="max-height:0; overflow:hidden; transition: max-height .3s ease;">
+        <p class="pb-5 text-mutedtext leading-relaxed">It depends on your family and assets, but we'll give you a clear, upfront estimate before any work begins — no surprise bills.</p>
+      </div>
+    </div>
+    <div class="faq-item reveal border border-hairline rounded-2xl bg-white overflow-hidden">
+      <button class="faq-trigger w-full flex items-center justify-between gap-4 text-left px-6 py-5 font-medium text-ink">
+        What happens if I die without a trust?
+        <svg class="faq-chevron w-5 h-5 text-mutedtext transition-transform flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+      </button>
+      <div class="faq-panel px-6" style="max-height:0; overflow:hidden; transition: max-height .3s ease;">
+        <p class="pb-5 text-mutedtext leading-relaxed">In most cases, your estate will need to go through California's probate court, which can take a year or more and cost your family time, money, and stress that a trust is designed to avoid.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="contact" class="bg-ink text-fog py-24">
+  <div class="max-w-4xl mx-auto px-6 lg:px-8 text-center reveal">
+    <p class="font-mono text-xs tracking-[0.2em] uppercase text-brasslight mb-5">Free 20-minute consultation</p>
+    <h2 class="font-serif font-normal text-4xl lg:text-5xl mb-6">Your family shouldn't have to guess.</h2>
+    <p class="text-fog/70 text-lg mb-10 max-w-xl mx-auto">Tell us what's going on, and we'll tell you plainly what your options are — no pressure, no obligation.</p>
+    <div class="flex flex-wrap items-center justify-center gap-4">
+      <a href="mailto:justin@hedemarklaw.com" class="inline-flex items-center gap-2 bg-brass text-white text-sm font-medium px-7 py-3.5 rounded-full hover:bg-white hover:text-ink transition-colors">
+        Book online
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+      </a>
+      <a href="tel:+14156921503" class="inline-flex items-center gap-2 border border-fog/30 text-fog text-sm font-medium px-7 py-3.5 rounded-full hover:border-fog transition-colors">
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.68 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.32 1.85.55 2.81.68A2 2 0 0 1 22 16.92z"/></svg>
+        415.692.1503
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-fog pt-16 pb-8 border-t border-hairline">
+  <div class="max-w-7xl mx-auto px-6 lg:px-8">
+    <div class="grid md:grid-cols-[1.4fr_1fr_1fr_1fr] gap-10 pb-12">
+      <div>
+        <p class="font-serif text-xl text-ink mb-3">Hedemark <span class="italic text-brass">Law</span></p>
+        <p class="text-sm text-mutedtext leading-relaxed max-w-xs">A professional corporation focused on estate planning, probate, and trust administration in San Francisco.</p>
+        <div class="flex gap-3 mt-5">
+          <a href="https://www.facebook.com/Hedemarklaw" aria-label="Facebook" class="w-9 h-9 rounded-full border border-hairline flex items-center justify-center text-mutedtext hover:border-brass hover:text-brass transition-colors text-sm font-semibold">f</a>
+          <a href="#" aria-label="LinkedIn" class="w-9 h-9 rounded-full border border-hairline flex items-center justify-center text-mutedtext hover:border-brass hover:text-brass transition-colors text-xs font-semibold">in</a>
+        </div>
+      </div>
+      <div>
+        <p class="text-xs uppercase tracking-wide text-mutedtext mb-4">Firm</p>
+        <ul class="space-y-2.5 text-sm text-ink/80">
+          <li><a href="#services" class="hover:text-brass transition-colors">Services</a></li>
+          <li><a href="#approach" class="hover:text-brass transition-colors">Our approach</a></li>
+          <li><a href="#about" class="hover:text-brass transition-colors">About Justin</a></li>
+          <li><a href="#faq" class="hover:text-brass transition-colors">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="text-xs uppercase tracking-wide text-mutedtext mb-4">Contact</p>
+        <ul class="space-y-2.5 text-sm text-ink/80">
+          <li class="flex items-start gap-2">
+            <svg class="w-4 h-4 mt-0.5 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-7.58 7-12A7 7 0 0 0 5 10c0 4.42 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            220 Montgomery Street, Suite 1100, San Francisco, CA 94104
+          </li>
+          <li class="flex items-center gap-2">
+            <svg class="w-4 h-4 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.68 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.32 1.85.55 2.81.68A2 2 0 0 1 22 16.92z"/></svg>
+            415.692.1503
+          </li>
+          <li class="flex items-center gap-2">
+            <svg class="w-4 h-4 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            justin@hedemarklaw.com
+          </li>
+        </ul>
+      </div>
+      <div>
+        <p class="text-xs uppercase tracking-wide text-mutedtext mb-4">Book online</p>
+        <p class="text-sm text-ink/80 leading-relaxed mb-4">Free 20-minute consultations for estate planning, probate, and trust administration.</p>
+        <a href="#contact" class="inline-flex items-center gap-2 text-sm font-medium text-brass hover:text-ink transition-colors">
+          Schedule now
+          <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="border-t border-hairline pt-6 flex flex-col md:flex-row gap-3 justify-between text-xs text-mutedtext">
+      <p class="max-w-2xl">No attorney-client relationship is formed by using this website. Consultations are limited to general information and do not constitute legal advice.</p>
+      <p id="footer-year" class="whitespace-nowrap">© 2026 Hedemark Law, P.C.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('footer-year').textContent = `© ${new Date().getFullYear()} Hedemark Law, P.C.`;
+
+  const header = document.getElementById('site-header');
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 12) header.classList.add('shadow-sm');
+    else header.classList.remove('shadow-sm');
+  });
+
+  const menuBtn = document.getElementById('menu-btn');
+  const mobileMenu = document.getElementById('mobile-menu');
+  const menuOpenIcon = document.getElementById('menu-icon-open');
+  const menuCloseIcon = document.getElementById('menu-icon-close');
+  menuBtn.addEventListener('click', () => {
+    const isHidden = mobileMenu.classList.contains('hidden');
+    mobileMenu.classList.toggle('hidden');
+    menuOpenIcon.classList.toggle('hidden');
+    menuCloseIcon.classList.toggle('hidden');
+    menuBtn.setAttribute('aria-expanded', String(isHidden));
+  });
+  mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    mobileMenu.classList.add('hidden');
+    menuOpenIcon.classList.remove('hidden');
+    menuCloseIcon.classList.add('hidden');
+  }));
+
+  const faqTriggers = document.querySelectorAll('.faq-trigger');
+  faqTriggers.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const panel = btn.nextElementSibling;
+      const chevron = btn.querySelector('.faq-chevron');
+      const isOpen = panel.style.maxHeight && panel.style.maxHeight !== '0px';
+      document.querySelectorAll('.faq-panel').forEach(p => p.style.maxHeight = '0px');
+      document.querySelectorAll('.faq-chevron').forEach(c => c.style.transform = 'rotate(0deg)');
+      if (!isOpen) {
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+        chevron.style.transform = 'rotate(180deg)';
+      }
+    });
+  });
+  if (faqTriggers[0]) {
+    const firstPanel = faqTriggers[0].nextElementSibling;
+    firstPanel.style.maxHeight = firstPanel.scrollHeight + 'px';
+    faqTriggers[0].querySelector('.faq-chevron').style.transform = 'rotate(180deg)';
+  }
+
+  const slides = Array.from(document.querySelectorAll('.testi-slide'));
+  const dotsWrap = document.getElementById('testi-dots');
+  let testiIdx = 0;
+  slides.forEach((_, i) => {
+    const dot = document.createElement('button');
+    dot.className = 'w-2 h-2 rounded-full ' + (i === 0 ? 'bg-brass' : 'bg-hairline');
+    dot.setAttribute('aria-label', `Go to testimonial ${i + 1}`);
+    dot.addEventListener('click', () => showTesti(i));
+    dotsWrap.appendChild(dot);
+  });
+  function showTesti(i) {
+    testiIdx = (i + slides.length) % slides.length;
+    slides.forEach((s, idx) => s.classList.toggle('hidden', idx !== testiIdx));
+    Array.from(dotsWrap.children).forEach((d, idx) => {
+      d.classList.toggle('bg-brass', idx === testiIdx);
+      d.classList.toggle('bg-hairline', idx !== testiIdx);
+    });
+  }
+  document.getElementById('testi-prev').addEventListener('click', () => showTesti(testiIdx - 1));
+  document.getElementById('testi-next').addEventListener('click', () => showTesti(testiIdx + 1));
+  setInterval(() => showTesti(testiIdx + 1), 7000);
+
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('in');
+        io.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+
+</body>
+</html>
