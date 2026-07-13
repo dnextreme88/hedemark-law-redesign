@@ -61,11 +61,12 @@ visual direction.)
 - **Commit messages MUST follow the Conventional Commits spec**
   (https://www.conventionalcommits.org/): `<type>[optional scope]: <description>`.
   Common types: `feat`, `fix`, `docs`, `style`, `refactor`, `chore`.
-- **The first line (subject) of every commit message MUST be no more than 100
-  characters** — retained on top of the Conventional Commits format. Keep it a
-  single concise summary of the change.
-- Write the description in the imperative mood (e.g. `feat: add FAQ accordion`,
-  not "Added" / "Adds").
-- If more detail is needed, leave the subject line, add one blank line, then a
-  body that explains **what** changed and **why**.
+- **Every commit message MUST be exactly three lines** (a blank line separates
+  each, per Git convention — do not exceed three lines of content):
+  1. **Subject** — the Conventional Commits summary. **MUST be ≤ 100 characters**,
+     in the imperative mood (e.g. `feat: add FAQ accordion`, not "Added" /
+     "Adds"). A single concise summary of the change.
+  2. **Body** — one line explaining **what** changed and **why**.
+     **MUST be ≤ 150 characters.**
+  3. **Co-author** — the `Co-Authored-By:` trailer, which MUST always remain.
 - Keep each commit focused on one logical change.
