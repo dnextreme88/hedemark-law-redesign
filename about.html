@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Your Attorney — Hedemark Law</title>
+  <meta name="description"
+    content="Meet Justin Hedemark, managing attorney at Hedemark Law, P.C. — estate planning, probate, and trust administration in San Francisco.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: '#00305B',
+            ink2: '#22384D',
+            fog: '#F4F7F9',
+            blue: '#377DBD',
+            bluelight: '#8FB9DF',
+            azure: '#0F4C85',
+            mist: '#EAF4F6',
+            mutedtext: '#525252',
+            hairline: '#DCE4EA',
+          },
+          fontFamily: {
+            serif: ['Fraunces', 'serif'],
+            sans: ['Inter', 'sans-serif'],
+            mono: ['"IBM Plex Mono"', 'monospace'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    [id] {
+      scroll-margin-top: 6rem;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity .7s ease, transform .7s ease;
+    }
+
+    .reveal.in {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    ::selection {
+      background: #377DBD;
+      color: #fff;
+    }
+
+    a,
+    button {
+      -webkit-tap-highlight-color: transparent;
+    }
+  </style>
+</head>
+
+<body class="font-sans bg-fog text-ink antialiased">
+
+  <a href="#top"
+    class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[100] bg-ink text-fog text-sm px-4 py-2 rounded">Skip
+    to content</a>
+
+  <div class="bg-azure text-fog text-center text-xs font-medium py-2 px-4">
+    Concept mockup — a modernized homepage direction for Hedemark Law, P.C. (not the live site)
+  </div>
+
+  <!-- HEADER -->
+  <header id="site-header"
+    class="fixed top-0 inset-x-0 z-50 transition-all duration-300 bg-fog/90 backdrop-blur border-b border-hairline">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <a href="index.html"
+          class="flex items-baseline gap-1.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue rounded">
+          <span class="font-serif text-2xl tracking-tight text-ink">Hedemark</span>
+          <span class="font-serif text-2xl italic text-blue">Law</span>
+        </a>
+        <nav class="hidden lg:flex items-center gap-9 font-medium text-sm text-ink/80">
+          <a href="index.html#services" class="hover:text-ink transition-colors">Services</a>
+          <a href="index.html#approach" class="hover:text-ink transition-colors">Our approach</a>
+          <a href="about.html" class="text-ink" aria-current="page">About Your Attorney</a>
+          <a href="index.html#faq" class="hover:text-ink transition-colors">FAQ</a>
+          <a href="index.html#contact" class="hover:text-ink transition-colors">Contact</a>
+        </nav>
+        <div class="hidden lg:flex items-center gap-5">
+          <a href="tel:+14156921503"
+            class="flex items-center gap-2 text-sm font-medium text-ink/80 hover:text-ink transition-colors">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path
+                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.68 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.32 1.85.55 2.81.68A2 2 0 0 1 22 16.92z" />
+            </svg>
+            415.692.1503
+          </a>
+          <a href="index.html#contact"
+            class="inline-flex items-center gap-2 bg-ink text-fog text-sm font-medium px-5 py-2.5 rounded-full hover:bg-blue transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue">
+            Book a free consultation
+          </a>
+        </div>
+        <button id="menu-btn" class="lg:hidden p-2 text-ink" aria-label="Open menu" aria-expanded="false">
+          <svg id="menu-icon-open" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+            <path d="M3 6h18" />
+            <path d="M3 12h18" />
+            <path d="M3 18h18" />
+          </svg>
+          <svg id="menu-icon-close" class="w-6 h-6 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+            <path d="M18 6 6 18" />
+            <path d="M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-menu" class="lg:hidden hidden border-t border-hairline bg-fog">
+      <nav class="flex flex-col px-6 py-6 gap-5 font-medium text-ink/80">
+        <a href="index.html#services">Services</a>
+        <a href="index.html#approach">Our approach</a>
+        <a href="about.html" class="text-ink" aria-current="page">About Your Attorney</a>
+        <a href="index.html#faq">FAQ</a>
+        <a href="index.html#contact">Contact</a>
+        <a href="tel:+14156921503" class="text-ink">Call 415.692.1503</a>
+        <a href="index.html#contact"
+          class="inline-flex items-center justify-center gap-2 bg-ink text-fog text-sm font-medium px-5 py-3 rounded-full mt-2">Book
+          a free consultation</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- PAGE HEADER BAND -->
+  <section id="top" class="relative pt-40 pb-16 overflow-hidden">
+    <div class="absolute inset-0 -z-10"
+      style="background-image: radial-gradient(circle at 1px 1px, #DCE4EA 1.2px, transparent 0); background-size: 28px 28px; opacity:.7;">
+    </div>
+    <div class="max-w-7xl mx-auto px-6 lg:px-8 relative">
+      <div class="max-w-3xl reveal">
+        <p class="font-mono text-base sm:text-2xl tracking-[0.3em] uppercase text-azure font-semibold mb-6">About your
+          attorney</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="max-w-7xl mx-auto px-6 lg:px-8 pb-24">
+    <div class="grid lg:grid-cols-[320px_1fr] gap-14 items-start">
+      <div class="reveal">
+        <div class="relative w-56 h-56 mx-auto lg:mx-0">
+          <div class="absolute rounded-full border"></div>
+          <div class="w-full h-full rounded-full overflow-hidden bg-ink2">
+            <img src="public/images/justin.png" alt="Justin Hedemark, managing attorney at Hedemark Law"
+              class="w-full h-full object-cover object-center">
+          </div>
+        </div>
+        <div class="mt-8 text-center lg:text-left">
+          <p class="font-serif text-3xl text-ink">Justin Hedemark</p>
+          <p class="text-sm text-mutedtext">Managing Attorney</p>
+          <div class="flex justify-center lg:justify-start gap-4 mt-4 text-mutedtext">
+            <a href="tel:+14156921503" class="hover:text-blue transition-colors" aria-label="Call Justin Hedemark"
+              title="415.692.1503">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.68 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.32 1.85.55 2.81.68A2 2 0 0 1 22 16.92z" />
+              </svg>
+            </a>
+            <a href="mailto:justin@hedemarklaw.com" class="hover:text-blue transition-colors"
+              aria-label="Email Justin Hedemark" title="justin@hedemarklaw.com">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="5" width="18" height="14" rx="2" />
+                <path d="m3 7 9 6 9-6" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="reveal">
+        <h2 class="font-serif font-normal text-4xl text-ink mb-6">Every plan starts with a conversation, <span
+            class="italic text-blue">not a form.</span></h2>
+        <div class="space-y-4 text-mutedtext leading-relaxed">
+          <p>Justin founded Hedemark Law to make estate planning feel less like paperwork and more like peace of mind.
+            Justin graduated from the University of San Diego in 2010 with a Bachelor of Arts in Communication Studies
+            and Minor in German. he then returned to the Bay Area and completed his J.D. in 2015, graduating with Honors
+            and specialization certificates in Environmental and Public Interest Law. Justin is also a published author,
+            and served as Executive Editor of the Golden Gate University Environmental Law Journal.</p>
+          <p>Justin has been a senior attorney with Hedemark Law, P.C. since 2015 and managing attorney since 2017. He
+            has a passion for connecting with clients and loves working with clients to achieve their estate planning
+            goals and getting to know each of our clients and making a difference in their lives by taking away the
+            unknown and uncertainty of what could happen without having a plan in place.</p>
+          <p>When he is not working, Justin enjoys playing with his nephew, traveling, and being active in his North
+            Beach Community.</p>
+        </div>
+        <div class="grid grid-cols-3 gap-6 mt-10 pt-8 border-t border-hairline">
+          <div>
+            <p class="font-serif text-3xl text-ink">10+</p>
+            <p class="text-xs text-mutedtext uppercase tracking-wide mt-1">Years in practice</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact" class="bg-ink text-fog py-24">
+    <div class="max-w-4xl mx-auto px-6 lg:px-8 text-center reveal">
+      <p class="font-mono text-xs tracking-[0.2em] uppercase text-bluelight mb-5">Free 20-minute consultation</p>
+      <h2 class="font-serif font-normal text-4xl lg:text-5xl mb-6">Your family shouldn't have to guess.</h2>
+      <p class="text-fog/70 text-lg mb-10 max-w-xl mx-auto">Tell us what's going on, and we'll tell you plainly what
+        your options are — no pressure, no obligation.</p>
+      <div class="flex flex-wrap items-center justify-center gap-4">
+        <a href="mailto:justin@hedemarklaw.com"
+          class="inline-flex items-center gap-2 bg-blue text-white text-sm font-medium px-7 py-3.5 rounded-full hover:bg-white hover:text-ink transition-colors">
+          Book online
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 12h14" />
+            <path d="m12 5 7 7-7 7" />
+          </svg>
+        </a>
+        <a href="tel:+14156921503"
+          class="inline-flex items-center gap-2 border border-fog/30 text-fog text-sm font-medium px-7 py-3.5 rounded-full hover:border-fog transition-colors">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path
+              d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.68 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.32 1.85.55 2.81.68A2 2 0 0 1 22 16.92z" />
+          </svg>
+          415.692.1503
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-fog pt-16 pb-8 border-t border-hairline">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+      <div class="grid md:grid-cols-[1.4fr_1fr_1fr_1fr] gap-10 pb-12">
+        <div>
+          <p class="font-serif text-xl text-ink mb-3">Hedemark <span class="italic text-blue">Law</span></p>
+          <p class="text-sm text-mutedtext leading-relaxed max-w-xs">A professional corporation focused on estate
+            planning, probate, and trust administration in San Francisco.</p>
+          <div class="flex gap-3 mt-5">
+            <a href="https://www.facebook.com/Hedemarklaw" aria-label="Facebook"
+              class="w-9 h-9 rounded-full border border-hairline flex items-center justify-center text-mutedtext hover:border-blue hover:text-blue transition-colors text-sm font-semibold">f</a>
+            <a href="#" aria-label="LinkedIn"
+              class="w-9 h-9 rounded-full border border-hairline flex items-center justify-center text-mutedtext hover:border-blue hover:text-blue transition-colors text-xs font-semibold">in</a>
+          </div>
+        </div>
+        <div>
+          <p class="text-xs uppercase tracking-wide text-mutedtext mb-4">Firm</p>
+          <ul class="space-y-2.5 text-sm text-ink/80">
+            <li><a href="index.html#services" class="hover:text-blue transition-colors">Services</a></li>
+            <li><a href="index.html#approach" class="hover:text-blue transition-colors">Our approach</a></li>
+            <li><a href="about.html" class="hover:text-blue transition-colors">About Your Attorney</a></li>
+            <li><a href="index.html#faq" class="hover:text-blue transition-colors">FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="text-xs uppercase tracking-wide text-mutedtext mb-4">Contact</p>
+          <ul class="space-y-2.5 text-sm text-ink/80">
+            <li class="flex items-start gap-2">
+              <svg class="w-4 h-4 mt-0.5 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 22s7-7.58 7-12A7 7 0 0 0 5 10c0 4.42 7 12 7 12z" />
+                <circle cx="12" cy="10" r="2.5" />
+              </svg>
+              220 Montgomery Street, Suite 1100, San Francisco, CA 94104
+            </li>
+            <li class="flex items-center gap-2">
+              <svg class="w-4 h-4 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.68 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.32 1.85.55 2.81.68A2 2 0 0 1 22 16.92z" />
+              </svg>
+              415.692.1503
+            </li>
+            <li class="flex items-center gap-2">
+              <svg class="w-4 h-4 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="5" width="18" height="14" rx="2" />
+                <path d="m3 7 9 6 9-6" />
+              </svg>
+              justin@hedemarklaw.com
+            </li>
+          </ul>
+        </div>
+        <div>
+          <p class="text-xs uppercase tracking-wide text-mutedtext mb-4">Book online</p>
+          <p class="text-sm text-ink/80 leading-relaxed mb-4">Free 20-minute consultations for estate planning, probate,
+            and trust administration.</p>
+          <a href="index.html#contact"
+            class="inline-flex items-center gap-2 text-sm font-medium text-blue hover:text-ink transition-colors">
+            Schedule now
+            <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14" />
+              <path d="m12 5 7 7-7 7" />
+            </svg>
+          </a>
+        </div>
+      </div>
+      <div class="border-t border-hairline pt-6 flex flex-col md:flex-row gap-3 justify-between text-xs text-mutedtext">
+        <p class="max-w-2xl">Do not submit any privileged or confidential information through this website or via email
+          to law firm as it will not be reviewed and does not create an attorney-client relationship. No attorney-client
+          relationship exists unless and until attorney and client sign a written agreement detailing the scope, rights,
+          and duties of both parties. </p>
+        <p id="footer-year" class="whitespace-nowrap">© 2026 Hedemark Law, P.C.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('footer-year').textContent = `© ${new Date().getFullYear()} Hedemark Law, P.C.`;
+
+    const header = document.getElementById('site-header');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 12) header.classList.add('shadow-sm');
+      else header.classList.remove('shadow-sm');
+    });
+
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const menuOpenIcon = document.getElementById('menu-icon-open');
+    const menuCloseIcon = document.getElementById('menu-icon-close');
+    menuBtn.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.contains('hidden');
+      mobileMenu.classList.toggle('hidden');
+      menuOpenIcon.classList.toggle('hidden');
+      menuCloseIcon.classList.toggle('hidden');
+      menuBtn.setAttribute('aria-expanded', String(isHidden));
+    });
+    mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+      mobileMenu.classList.add('hidden');
+      menuOpenIcon.classList.remove('hidden');
+      menuCloseIcon.classList.add('hidden');
+    }));
+
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  </script>
+
+</body>
+
+</html>
