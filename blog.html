@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog — Hedemark Law</title>
+  <meta name="description"
+    content="Insights and updates on estate planning, probate, and trust administration from Hedemark Law, P.C. in San Francisco.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: '#00305B',
+            ink2: '#22384D',
+            fog: '#F4F7F9',
+            blue: '#377DBD',
+            bluelight: '#8FB9DF',
+            azure: '#0F4C85',
+            mist: '#EAF4F6',
+            mutedtext: '#525252',
+            hairline: '#DCE4EA',
+          },
+          fontFamily: {
+            serif: ['Fraunces', 'serif'],
+            sans: ['Inter', 'sans-serif'],
+            mono: ['"IBM Plex Mono"', 'monospace'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    [id] {
+      scroll-margin-top: 6rem;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity .7s ease, transform .7s ease;
+    }
+
+    .reveal.in {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    ::selection {
+      background: #377DBD;
+      color: #fff;
+    }
+
+    a,
+    button {
+      -webkit-tap-highlight-color: transparent;
+    }
+  </style>
+</head>
+
+<body class="font-sans bg-fog text-ink antialiased">
+
+  <a href="#top"
+    class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[100] bg-ink text-fog text-sm px-4 py-2 rounded">Skip
+    to content</a>
+
+  <div class="bg-azure text-fog text-center text-xs font-medium py-2 px-4">
+    Concept mockup — a modernized homepage direction for Hedemark Law, P.C. (not the live site)
+  </div>
+
+  <!-- HEADER -->
+  <header id="site-header"
+    class="fixed top-0 inset-x-0 z-50 transition-all duration-300 bg-hairline/90 backdrop-blur border-b border-hairline">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <a href="index.html"
+          class="flex items-center focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue rounded">
+          <img src="public/images/logo.avif" alt="Hedemark Law, P.C." width="191" height="36" class="h-9 w-auto">
+        </a>
+        <nav class="hidden lg:flex items-center gap-9 font-medium text-sm text-ink/80">
+          <a href="services.html" class="hover:text-ink transition-colors">Services</a>
+          <a href="about.html" class="hover:text-ink transition-colors">About Your Attorney</a>
+          <a href="blog.html" class="text-ink" aria-current="page">Blog</a>
+        </nav>
+        <div class="hidden lg:flex items-center gap-5">
+          <a href="tel:+14156921503"
+            class="flex items-center gap-2 text-sm font-medium text-ink/80 hover:text-ink transition-colors">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path
+                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.68 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.32 1.85.55 2.81.68A2 2 0 0 1 22 16.92z" />
+            </svg>
+            415-692-1503
+          </a>
+          <a href="booking.html"
+            class="inline-flex items-center gap-2 bg-ink text-fog text-sm font-medium px-5 py-2.5 rounded-full hover:bg-blue transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue">
+            Book a free consultation
+          </a>
+        </div>
+        <button id="menu-btn" class="lg:hidden p-2 text-ink" aria-label="Open menu" aria-expanded="false">
+          <svg id="menu-icon-open" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+            <path d="M3 6h18" />
+            <path d="M3 12h18" />
+            <path d="M3 18h18" />
+          </svg>
+          <svg id="menu-icon-close" class="w-6 h-6 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+            <path d="M18 6 6 18" />
+            <path d="M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-menu" class="lg:hidden hidden border-t border-hairline bg-fog">
+      <nav class="flex flex-col px-6 py-6 gap-5 font-medium text-ink/80">
+        <a href="services.html">Services</a>
+        <a href="about.html">About Your Attorney</a>
+        <a href="blog.html" class="text-ink" aria-current="page">Blog</a>
+        <a href="tel:+14156921503" class="text-ink">Call 415-692-1503</a>
+        <a href="booking.html"
+          class="inline-flex items-center justify-center gap-2 bg-ink text-fog text-sm font-medium px-5 py-3 rounded-full mt-2">Book
+          a free consultation</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- PAGE HEADER BAND -->
+  <section id="top" class="relative pt-40 pb-12 overflow-hidden">
+    <div class="absolute inset-0 -z-10"
+      style="background-image: radial-gradient(circle at 1px 1px, #DCE4EA 1.2px, transparent 0); background-size: 28px 28px; opacity:.7;">
+    </div>
+    <div class="max-w-4xl mx-auto px-6 lg:px-8 relative">
+      <div class="reveal">
+        <p class="font-mono text-base sm:text-2xl tracking-[0.3em] uppercase text-azure font-semibold mb-6">Blog</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- POST LIST -->
+  <section class="max-w-4xl mx-auto px-6 lg:px-8 pb-16">
+    <div id="post-list" class="space-y-10"></div>
+
+    <!-- PAGINATION -->
+    <nav id="pagination" class="flex flex-wrap items-center justify-center gap-2 pt-14 mt-10 border-t border-hairline"
+      aria-label="Blog pagination"></nav>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-fog pt-16 pb-8 border-t border-hairline">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+      <div class="grid md:grid-cols-[1.4fr_1fr_1fr_1fr] gap-10 pb-12">
+        <div>
+          <p class="font-serif text-xl text-ink mb-3">Hedemark <span class="italic text-blue">Law</span></p>
+          <p class="text-sm text-mutedtext leading-relaxed max-w-xs">A professional corporation focused on estate
+            planning, probate, and trust administration in San Francisco.</p>
+          <div class="flex gap-3 mt-5">
+            <a href="https://www.facebook.com/Hedemarklaw" aria-label="Facebook"
+              class="w-9 h-9 rounded-full border border-hairline flex items-center justify-center text-mutedtext hover:border-blue hover:text-blue transition-colors text-sm font-semibold">f</a>
+            <a href="https://www.linkedin.com/in/justin-hedemark-esq-a76085b8/" aria-label="LinkedIn"
+              class="w-9 h-9 rounded-full border border-hairline flex items-center justify-center text-mutedtext hover:border-blue hover:text-blue transition-colors text-xs font-semibold">in</a>
+          </div>
+        </div>
+        <div>
+          <p class="text-xs uppercase tracking-wide text-mutedtext mb-4">Firm</p>
+          <ul class="space-y-2.5 text-sm text-ink/80">
+            <li><a href="services.html" class="hover:text-blue transition-colors">Services</a></li>
+            <li><a href="about.html" class="hover:text-blue transition-colors">About Your Attorney</a></li>
+            <li><a href="blog.html" class="hover:text-blue transition-colors">Blog</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="text-xs uppercase tracking-wide text-mutedtext mb-4">Contact</p>
+          <ul class="space-y-2.5 text-sm text-ink/80">
+            <li class="flex items-start gap-2">
+              <svg class="w-4 h-4 mt-0.5 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 22s7-7.58 7-12A7 7 0 0 0 5 10c0 4.42 7 12 7 12z" />
+                <circle cx="12" cy="10" r="2.5" />
+              </svg>
+              220 Montgomery Street, Suite 1100, San Francisco, CA 94104
+            </li>
+            <li class="flex items-center gap-2">
+              <svg class="w-4 h-4 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.68 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.32 1.85.55 2.81.68A2 2 0 0 1 22 16.92z" />
+              </svg>
+              415-692-1503
+            </li>
+            <li class="flex items-center gap-2">
+              <svg class="w-4 h-4 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="5" width="18" height="14" rx="2" />
+                <path d="m3 7 9 6 9-6" />
+              </svg>
+              justin@hedemarklaw.com
+            </li>
+          </ul>
+        </div>
+        <div>
+          <p class="text-xs uppercase tracking-wide text-mutedtext mb-4">Book online</p>
+          <p class="text-sm text-ink/80 leading-relaxed mb-4">Free 20-minute consultations for estate planning, probate,
+            and trust administration.</p>
+          <a href="booking.html"
+            class="inline-flex items-center gap-2 text-sm font-medium text-blue hover:text-ink transition-colors">
+            Schedule now
+            <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14" />
+              <path d="m12 5 7 7-7 7" />
+            </svg>
+          </a>
+        </div>
+      </div>
+      <div class="border-t border-hairline pt-6 flex flex-col md:flex-row gap-3 justify-between text-xs text-mutedtext">
+        <p class="max-w-2xl">Do not submit any privileged or confidential information through this website or via email
+          to law firm as it will not be reviewed and does not create an attorney-client relationship. No attorney-client
+          relationship exists unless and until attorney and client sign a written agreement detailing the scope, rights,
+          and duties of both parties. </p>
+        <p id="footer-year" class="whitespace-nowrap">© 2026 Hedemark Law, P.C.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('footer-year').textContent = `© ${new Date().getFullYear()} Hedemark Law, P.C.`;
+
+    const header = document.getElementById('site-header');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 12) header.classList.add('shadow-sm');
+      else header.classList.remove('shadow-sm');
+    });
+
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const menuOpenIcon = document.getElementById('menu-icon-open');
+    const menuCloseIcon = document.getElementById('menu-icon-close');
+    menuBtn.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.contains('hidden');
+      mobileMenu.classList.toggle('hidden');
+      menuOpenIcon.classList.toggle('hidden');
+      menuCloseIcon.classList.toggle('hidden');
+      menuBtn.setAttribute('aria-expanded', String(isHidden));
+    });
+    mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+      mobileMenu.classList.add('hidden');
+      menuOpenIcon.classList.remove('hidden');
+      menuCloseIcon.classList.add('hidden');
+    }));
+
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+    /* ---- Blog listing: client-side pagination (2 posts per page) ---- */
+    const POSTS = [ // newest first
+      {
+        title: 'March 7th is National Genealogy Day: Investigate the Past and Impact the Future',
+        date: 'Mar 7, 2026',
+        url: 'blog-post-1.html',
+        excerpt: 'Genealogy has long fascinated many people, and it continues to be studied by those who are interested in discovering who they descended from and what those family members were like. Many of us have gazed at black and white or sepia-tone photos of ancestors whose names we don\'t know and wondered about their.'
+      },
+      {
+        title: 'A Tale of Two Celebrities: Chadwick Boseman and Eddie Van Halen',
+        date: 'Feb 20, 2026',
+        url: 'blog-post-2.html',
+        excerpt: 'The death of an iconic figure can sometimes impact us deeply because it reminds us of our shared humanity. With a celebrity\'s passing, we realize that death is an equalizer. It also reminds us of the importance of estate planning to protect.'
+      },
+      {
+        title: 'Strategies for Your Charitable Planning',
+        date: 'Feb 6, 2026',
+        url: 'blog-post-3.html',
+        excerpt: 'Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam eaque ipsa quae ab illo inventore veritatis et quasi.'
+      },
+      {
+        title: 'We All Need a Yearly Checkup: Your Estate Plan Does Too',
+        date: 'Jan 23, 2026',
+        url: 'blog-post-4.html',
+        excerpt: 'Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet consectetur adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam.'
+      },
+      {
+        title: 'The Recipe for a Satisfying Estate Plan',
+        date: 'Jan 9, 2026',
+        url: 'blog-post-5.html',
+        excerpt: 'At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi sint.'
+      }
+    ];
+    const PER_PAGE = 2;
+    const totalPages = Math.ceil(POSTS.length / PER_PAGE);
+    let currentPage = 1;
+
+    const postList = document.getElementById('post-list');
+    const pagination = document.getElementById('pagination');
+    const truncate = (s, n = 120) => s.length > n ? s.slice(0, n).trimEnd() + '…' : s;
+
+    const arrowRight =
+      '<svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>';
+    const arrowLeft =
+      '<svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>';
+
+    function cardHTML(p) {
+      return `
+        <article class="reveal border-t border-hairline pt-8">
+          <p class="font-mono text-xs uppercase tracking-wide text-mutedtext mb-3">${p.date}</p>
+          <h2 class="font-serif font-normal text-2xl lg:text-3xl text-ink leading-snug mb-3">
+            <a href="${p.url}" class="hover:text-blue transition-colors">${p.title}</a>
+          </h2>
+          <p class="text-mutedtext leading-relaxed mb-4">${truncate(p.excerpt)}</p>
+          <a href="${p.url}" class="inline-flex items-center gap-1.5 text-sm font-medium text-blue hover:text-ink transition-colors">Read more ${arrowRight}</a>
+        </article>`;
+    }
+
+    const btnBase =
+      'inline-flex items-center justify-center gap-1.5 min-w-[2.5rem] h-10 px-3 rounded-full border text-sm font-medium transition-colors disabled:opacity-40 disabled:cursor-not-allowed';
+
+    function renderPagination() {
+      let html = '';
+      html += `<button type="button" data-nav="prev" class="${btnBase} border-hairline text-ink/80 enabled:hover:border-blue enabled:hover:text-blue" ${currentPage === 1 ? 'disabled' : ''} aria-label="Previous page">${arrowLeft} Prev</button>`;
+      for (let i = 1; i <= totalPages; i++) {
+        const active = i === currentPage;
+        html += `<button type="button" data-page="${i}" class="${btnBase} ${active ? 'bg-ink text-fog border-ink' : 'border-hairline text-ink/80 hover:border-blue hover:text-blue'}" ${active ? 'aria-current="page"' : ''}>${i}</button>`;
+      }
+      html += `<button type="button" data-nav="next" class="${btnBase} border-hairline text-ink/80 enabled:hover:border-blue enabled:hover:text-blue" ${currentPage === totalPages ? 'disabled' : ''} aria-label="Next page">Next ${arrowRight}</button>`;
+      pagination.innerHTML = html;
+    }
+
+    function renderPage() {
+      const start = (currentPage - 1) * PER_PAGE;
+      postList.innerHTML = POSTS.slice(start, start + PER_PAGE).map(cardHTML).join('');
+      renderPagination();
+      postList.querySelectorAll('.reveal').forEach(el => io.observe(el));
+    }
+
+    pagination.addEventListener('click', (e) => {
+      const btn = e.target.closest('button');
+      if (!btn || btn.disabled) return;
+      if (btn.dataset.page) currentPage = Number(btn.dataset.page);
+      else if (btn.dataset.nav === 'prev' && currentPage > 1) currentPage--;
+      else if (btn.dataset.nav === 'next' && currentPage < totalPages) currentPage++;
+      renderPage();
+      document.getElementById('top').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+
+    renderPage();
+  </script>
+
+</body>
+
+</html>
